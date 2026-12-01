@@ -1,0 +1,17 @@
+# 内核模块编译产物
+*.ko
+*.o
+*.mod
+*.mod.c
+*.symvers
+*.order
+.*.cmd
+.tmp_versions/
+Module.symvers
+
+# 用户态程序
+user/build/
+
+# 临时
+*.log
+*.dtbo
